@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="paper" data-fontsize="md">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1E3A8A" id="meta-theme-color" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="行测陪练" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>行测AI陪练 · 个人备考舱</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+  <link rel="apple-touch-icon" href="./icons/icon.svg" />
+  <link rel="stylesheet" href="./styles.css?v=2" />
+</head>
+<body>
+  <div id="app" class="app-shell"></div>
+
+  <!-- Fullscreen Image Lightbox for future 图推 / 资料分析 chart zooming -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+    <button id="lightbox-close" class="lightbox-close" aria-label="关闭大图">✕ 关闭</button>
+    <img id="lightbox-img" src="" alt="题目原图放大" />
+  </div>
+
+  <script src="./data/bank.js?v=2"></script>
+  <script src="./app.js?v=2"></script>
+</body>
+</html>
